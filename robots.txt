@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://erevmoked-cyber.github.io/scan2contact/sitemap.xml
